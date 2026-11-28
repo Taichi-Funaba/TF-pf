@@ -1,0 +1,408 @@
+@charset "UTF-8";
+
+/* 基本設定 */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0 ;
+    font-family: 'Noto Sans JP',sans-serif ;
+    background-color: #f5f2ec;
+    color: #353535;
+    line-height: 1.9;
+
+    
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* headerの設定 */
+.header {
+    position: relative;
+    min-height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.header-seption {
+    position: absolute;
+    inset: 0;
+    background: rgb(178, 147, 147);
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.header-label {
+    letter-spacing: 5px;
+    font-size: 8px;
+}
+
+.header h1 {
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.header-subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.header-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: 1px solid white;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: white;
+    color: #333;
+}
+
+/* main-visualの構成 */
+
+.main-visual {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    padding: 32px;
+    width: 40%;
+    border-radius: 25px;
+    margin: 110px auto;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+}
+
+/*　プロフィールの構成　*/
+.profile-image {
+    height: auto;
+    width: 36%;
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 360px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.prof {
+    text-align: center;
+    font-size: 32px;
+    font-weight:bold;
+    color: #fba563;
+   
+}
+
+
+ .name {
+    justify-content:center;
+    font-weight: bold;
+    font-size: 48px;
+    text-align: center;
+    gap:40%;
+}   
+
+h2 {
+    text-align: center;
+    color: #fba563;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.hobby-intro {
+    text-align: center;
+    margin:  48px;
+}
+
+.hobby-item {
+    margin-bottom: 0;
+}
+
+
+h3 {
+    color: #fba563;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+.hobby-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.hobby-card {
+    display: grid;
+    grid-template-columns: 1.0fr 1.4fr;
+    align-items: center;
+    gap: 25px;
+
+    width: 100%;
+    height: 360px;
+    max-width: 800px;
+    margin: 0 auto;
+
+    background: rgb(255, 255, 255);
+    border-radius: 25px;
+    padding: 35px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+
+.hobby-number {
+    color: #d28a61;
+    letter-spacing: 3px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hobby-text h3 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.hobby-text p {
+    font-size: 18px;
+    color: #777;
+    line-height: 2.1;
+}
+
+
+/* スライダー */
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    max-width: 240px;
+    margin-left: 30%;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #eee;
+}
+
+.slider-images {
+    position: relative;
+    width: 100%;
+    height: 240px;
+}
+
+.slider-images img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.slider-images img.active {
+    opacity: 1;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prev:hover,
+.next:hover {
+    background: #d28a61;
+}
+
+.prev {
+    left: 12px;
+}
+
+.next {
+    right: 12px;
+}
+
+.career-section {
+    width: 90%;
+    max-width: 800px;
+    margin: 100px auto;
+}
+
+.career-card {
+    width: 100%;
+    margin: 0 auto;
+    background: white;
+    border-radius: 25px;
+    padding: 50px 60px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+}
+
+.career-item {
+    display: grid;
+    grid-template-columns: 100px 25px 1fr;
+    gap: 20px;
+    position: relative;
+    padding-bottom: 45px;
+}
+
+.career-item:last-child {
+    padding-bottom: 0;
+}
+
+.career-date {
+    color: #bd7954;
+    font-weight: bold;
+    font-size: 18px;
+    padding-top: 2px;
+}
+
+.career-dot {
+    width: 13px;
+    height: 13px;
+    background: #d28a61;
+    border-radius: 50%;
+    margin-top: 8px;
+    position: relative;
+}
+
+.career-dot::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: calc(100% + 45px);
+    background: #eadbd0;
+    top: 13px;
+    left: 5px;
+}
+
+.career-item:last-child .career-dot::after {
+    display: none;
+}
+
+.career-category {
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: #b77a59;
+    font-weight: bold;
+}
+
+.career-description h3 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.career-description p {
+    color: #777;
+    font-size: 16px;
+    margin: 0;
+}
+
+footer {
+    background: #343331;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+footer span {
+    color: #bbb;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+
+/* スマホの画面設定*/
+
+
+@media(max-width: 768px) {
+
+    .section {
+        width: 92%;
+        margin: 75px auto;
+    }
+
+    .header {
+        min-height: 430px;
+    }
+
+    .profile-image {
+        width: 100%;
+    }
+
+    .profile-image img {
+        height: 300px;
+    }
+
+
+    .hobby-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .slider-images {
+        height: 280px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .career-card {
+        padding: 25px 12px;
+    }
+
+    .career-item {
+        grid-template-columns: 65px 12px 1fr;
+        gap: 8px;
+    }
+
+    .career-date {
+        font-size: 11px;
+    }
+
+}
