@@ -224,6 +224,46 @@ h2 {
     font-weight: bold;
 }
 
+/* ワークセクション */
+
+.work-section {
+    width: 100%;
+    margin: 20px auto;
+    max-width: 550px;
+    background: white;
+    border-radius: 25px;
+    padding: 50px 50px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #fba563;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.work-image {
+    text-align: center;
+    margin: 0 auto ;
+    max-width: 300px;
+
+}
+
+.work-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+
+.work-info {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
 /* 趣味の構成 */
 
 
